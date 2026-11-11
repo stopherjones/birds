@@ -347,7 +347,7 @@
         "name": "Cormorant",
         "code": "cormorant",
         "seen": true,
-        "where_seen": "Lindisfarne, Northumberland",
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/cormorant"
     },
@@ -442,8 +442,8 @@
     {
         "name": "Dunlin",
         "code": "dunlin",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/dunlin"
     },
@@ -506,8 +506,8 @@
     {
         "name": "Gadwall",
         "code": "gadwall",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Far Ings, Lincolnshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/gadwall"
     },
@@ -626,8 +626,8 @@
     {
         "name": "Great Black-backed Gull",
         "code": "great_black_backed_gull",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/great-black-backed-gull"
     },
@@ -722,8 +722,8 @@
     {
         "name": "Greenshank",
         "code": "greenshank",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/greenshank"
     },
@@ -731,7 +731,7 @@
         "name": "Grey Heron",
         "code": "grey_heron",
         "seen": true,
-        "where_seen": "Lake District",
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/grey-heron"
     },
@@ -810,8 +810,8 @@
     {
         "name": "Hobby",
         "code": "hobby",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bielby, East Yorkshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/hobby"
     },
@@ -1130,8 +1130,8 @@
     {
         "name": "Meadow Pipit",
         "code": "meadow_pipit",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/meadow-pipit"
     },
@@ -1274,8 +1274,8 @@
     {
         "name": "Pink-footed Goose",
         "code": "pink_footed_goose",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bielby, East Yorkshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/pink-footed-goose"
     },
@@ -1426,8 +1426,8 @@
     {
         "name": "Redshank",
         "code": "redshank",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/redshank"
     },
@@ -1451,7 +1451,7 @@
         "name": "Reed Bunting",
         "code": "reed_bunting",
         "seen": true,
-        "where_seen": "Pocklington Canal",
+        "where_seen": "Pocklington Canal, East Yorkshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/reed-bunting"
     },
@@ -1482,8 +1482,8 @@
     {
         "name": "Ringed Plover",
         "code": "ringed_plover",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/ringed-plover"
     },
@@ -1506,8 +1506,8 @@
     {
         "name": "Rock Pipit",
         "code": "rock_pipit",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/rock-pipit"
     },
@@ -1562,8 +1562,8 @@
     {
         "name": "Sanderling",
         "code": "sanderling",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/sanderling"
     },
@@ -1618,8 +1618,8 @@
     {
         "name": "Shag",
         "code": "shag",
-        "seen": false,
-        "where_seen": "",
+        "seen": true,
+        "where_seen": "Bryher, Isles of Scilly",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/shag"
     },
@@ -1811,7 +1811,7 @@
         "name": "Swallow",
         "code": "swallow",
         "seen": true,
-        "where_seen": "Mull",
+        "where_seen": "Thornton, East Yorkshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/swallow"
     },
@@ -2118,5 +2118,14 @@
         "where_seen": "Bielby, East Yorkshire",
         "photos": [],
         "url": "https://www.rspb.org.uk/birds-and-wildlife/yellowhammer"
+    },
+    {
+        "name": "Buff-breasted Sandpiper",
+        "code": "buff_breasted_sandpiper__tresco,_isles_of_scilly",
+        "seen": true,
+        "where_seen": "tresco,_isles_of_scilly",
+        "photos": [],
+        "url": "",
+        "is_other_bird": true
     }
 ]
