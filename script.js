@@ -5,7 +5,7 @@
 
 const CONFIG = {
     dataPath: 'birds.json',
-    placeholderImg: 'images/bird-icon.png',
+    placeholderImg: 'images/bird_icon__location_not_recorded.webp',
     localImgDir: 'images/birds/'
 };
 let allBirds = [];
