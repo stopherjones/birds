@@ -2127,5 +2127,14 @@
         "photos": [],
         "url": "",
         "is_other_bird": true
+    },
+    {
+        "name": "bird-icon",
+        "code": "bird_icon__location_not_recorded",
+        "seen": true,
+        "where_seen": "Location not recorded",
+        "photos": [],
+        "url": "",
+        "is_other_bird": true
     }
 ]
