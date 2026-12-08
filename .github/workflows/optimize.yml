@@ -80,7 +80,11 @@ jobs:
               return new_bird
 
           for filename in os.listdir(bird_dir):
-              if os.path.isdir(os.path.join(bird_dir, filename)) or not filename.lower().endswith(valid_extensions):
+              if (
+                  filename.lower() == 'bird-icon.png'
+                  or os.path.isdir(os.path.join(bird_dir, filename))
+                  or not filename.lower().endswith(valid_extensions)
+              ):
                   continue
                   
               raw_name, ext = os.path.splitext(filename)
@@ -177,6 +181,9 @@ jobs:
 
           for filename in os.listdir(bird_dir):
               if os.path.isdir(os.path.join(bird_dir, filename)):
+                  continue
+
+              if filename.lower() == "bird-icon.png":
                   continue
                   
               if filename.lower().endswith(valid_extensions):
